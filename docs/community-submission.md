@@ -1,7 +1,5 @@
 # Community Submission Checklist
 
-Current release target: `0.1.0`
-
 ## Repository
 
 - [ ] Public GitHub repository exists.

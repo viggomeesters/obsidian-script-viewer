@@ -17,4 +17,10 @@ git config core.hooksPath .githooks
 
 After publishing a release, `./scripts/check.sh --release` (needs `gh`) verifies it: tag without `v`, not a draft, the assets and the manifest version.
 
+Releases are made by the maintainer with a local script that builds from a clean clone of `main`:
+
+- `./scripts/release-local.sh <version> --dry-run` checks the version and the changelog section, runs `./scripts/check.sh` and prints the checksums, without tagging or publishing.
+- `./scripts/release-local.sh <version>` then tags, publishes `main.js`, `manifest.json`, `styles.css` and `SHA256SUMS.txt`, and reads the release back with `./scripts/check.sh --release`.
+- The release workflow in `.github/workflows/release.yml` (manually started, not tag-triggered) is not used while GitHub Actions is unavailable.
+
 Avoid adding runtime network access, clipboard access, file mutation, subprocess execution, code execution, permission changes, formatters, linters, or IDE-like behavior without a documented design decision.
