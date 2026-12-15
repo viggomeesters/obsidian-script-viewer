@@ -5,6 +5,10 @@
   --script-viewer-row: var(--background-secondary);
   --script-viewer-warning: var(--color-orange);
   --script-viewer-danger: var(--color-red);
+  /* Warning and danger sentences: the theme colour mixed towards the text colour,
+     so they stay readable on light themes. Stripes and markers keep the plain colour. */
+  --script-viewer-warning-text: color-mix(in srgb, var(--script-viewer-warning) 65%, var(--text-normal));
+  --script-viewer-danger-text: color-mix(in srgb, var(--script-viewer-danger) 65%, var(--text-normal));
   --script-viewer-success: var(--color-green);
   display: flex;
   flex-direction: column;
@@ -129,7 +133,7 @@
 }
 
 .script-viewer__note {
-  color: var(--script-viewer-warning);
+  color: var(--script-viewer-warning-text);
 }
 
 .script-viewer__warnings,
@@ -160,11 +164,11 @@
 }
 
 .script-viewer__risk--warning {
-  color: var(--script-viewer-warning);
+  color: var(--script-viewer-warning-text);
 }
 
 .script-viewer__risk--danger {
-  color: var(--script-viewer-danger);
+  color: var(--script-viewer-danger-text);
 }
 
 .script-viewer__source {

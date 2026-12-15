@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Syntax, warning and danger colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do.
+- Syntax, warning and danger colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do. Safety hint sentences and the lines-rendered note mix the warning or danger colour with the text colour, so they stay readable on light themes.
 
 ## 0.1.4 - 2026-11-16
 
