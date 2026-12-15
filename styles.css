@@ -3,9 +3,9 @@
   --script-viewer-muted: var(--text-muted);
   --script-viewer-accent: var(--interactive-accent);
   --script-viewer-row: var(--background-secondary);
-  --script-viewer-warning: #b45309;
-  --script-viewer-danger: #b91c1c;
-  --script-viewer-success: #047857;
+  --script-viewer-warning: var(--color-orange);
+  --script-viewer-danger: var(--color-red);
+  --script-viewer-success: var(--color-green);
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -237,32 +237,32 @@
 }
 
 .script-viewer__token-comment {
-  color: #64748b;
+  color: var(--code-comment);
 }
 
 .script-viewer__token-string {
-  color: #047857;
+  color: var(--code-string);
 }
 
 .script-viewer__token-variable {
-  color: #2563eb;
+  color: var(--code-property);
 }
 
 .script-viewer__token-substitution {
-  color: #9333ea;
+  color: var(--code-value);
 }
 
 .script-viewer__token-path {
-  color: #0f766e;
+  color: var(--code-function);
 }
 
 .script-viewer__token-url {
-  color: #0369a1;
+  color: var(--text-accent);
   text-decoration: underline;
 }
 
 .script-viewer__token-flag {
-  color: #b45309;
+  color: var(--code-important);
 }
 
 .script-viewer__token-risk {
@@ -271,7 +271,7 @@
 }
 
 .script-viewer__token-keyword {
-  color: #7c3aed;
+  color: var(--code-keyword);
   font-weight: 700;
 }
 
