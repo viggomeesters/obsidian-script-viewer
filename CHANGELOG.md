@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Syntax, warning and danger colours come from the theme (Obsidian's `--code-*` and `--color-*` variables), so the viewer follows the theme and light/dark mode like code blocks do.
+
 ## 0.1.4 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
